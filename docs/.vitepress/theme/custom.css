@@ -1,0 +1,31 @@
+/**
+ * Brand colors carried over from the original static site's assets/style.css
+ */
+:root {
+  --vp-c-brand-1: #059669;
+  --vp-c-brand-2: #0284c7;
+  --vp-c-brand-3: #0284c7;
+
+  --vp-home-hero-name-color: transparent;
+  --vp-home-hero-name-background: -webkit-linear-gradient(120deg, #059669 30%, #0284c7);
+}
+
+.dark {
+  --vp-c-brand-1: #6ee7b7;
+  --vp-c-brand-2: #7dd3fc;
+  --vp-c-brand-3: #7dd3fc;
+
+  --vp-home-hero-name-background: -webkit-linear-gradient(120deg, #6ee7b7 30%, #7dd3fc);
+}
+
+.project-card {
+  background: var(--vp-c-bg-soft);
+  border: 1px solid var(--vp-c-divider);
+  border-radius: 12px;
+  padding: 1.25rem 1.5rem;
+}
+.project-card h3 {
+  margin-top: 0 !important;
+  border-top: none !important;
+  padding-top: 0 !important;
+}

@@ -1,0 +1,25 @@
+{
+  "name": "atul-test-github-pages",
+  "version": "1.0.0",
+  "private": true,
+  "description": "A small VitePress site used to test GitHub Pages deployment.",
+  "scripts": {
+    "docs:dev": "vitepress dev docs",
+    "docs:build": "vitepress build docs",
+    "docs:preview": "vitepress preview docs"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/AtulRaj06/atul-test-github-pages.git"
+  },
+  "author": "",
+  "license": "ISC",
+  "type": "module",
+  "bugs": {
+    "url": "https://github.com/AtulRaj06/atul-test-github-pages/issues"
+  },
+  "homepage": "https://github.com/AtulRaj06/atul-test-github-pages#readme",
+  "devDependencies": {
+    "vitepress": "^1.6.4"
+  }
+}
