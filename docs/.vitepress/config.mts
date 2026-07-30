@@ -3,11 +3,11 @@ import { defineConfig } from 'vitepress'
 export default defineConfig({
   title: 'atul-test-pages',
   description: 'A small site used to test GitHub Pages deployment with VitePress.',
-  base: '/atul-test-github-pages/',
+  base: '/',
   lastUpdated: true,
   cleanUrls: true,
 
-  head: [['link', { rel: 'icon', href: '/atul-test-github-pages/favicon.svg' }]],
+  head: [['link', { rel: 'icon', href: '/favicon.svg' }]],
 
   themeConfig: {
     siteTitle: 'atul-test-pages',
@@ -36,7 +36,7 @@ export default defineConfig({
     },
 
     socialLinks: [
-      { icon: 'github', link: 'https://github.com/AtulRaj06/atul-test-github-pages' },
+      { icon: 'github', link: 'https://github.com/AtulRaj06/atulraj06.github.io' },
     ],
 
     footer: {
@@ -49,7 +49,7 @@ export default defineConfig({
     },
 
     editLink: {
-      pattern: 'https://github.com/AtulRaj06/atul-test-github-pages/edit/main/docs/:path',
+      pattern: 'https://github.com/AtulRaj06/atulraj06.github.io/edit/main/docs/:path',
       text: 'Edit this page on GitHub',
     },
   },

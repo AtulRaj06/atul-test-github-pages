@@ -14,7 +14,7 @@ hero:
       link: /projects
     - theme: alt
       text: View on GitHub
-      link: https://github.com/AtulRaj06/atul-test-github-pages
+      link: https://github.com/AtulRaj06/atulraj06.github.io
 
 features:
   - icon: 📦
@@ -25,7 +25,7 @@ features:
     details: Client-side Vue runs fine on a statically generated page.
   - icon: 🔗
     title: Repo
-    details: '<a href="https://github.com/AtulRaj06/atul-test-github-pages" target="_blank" rel="noopener">AtulRaj06/atul-test-github-pages</a>'
+    details: '<a href="https://github.com/AtulRaj06/atulraj06.github.io" target="_blank" rel="noopener">AtulRaj06/atulraj06.github.io</a>'
 ---
 
 <script setup>

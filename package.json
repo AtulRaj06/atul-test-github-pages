@@ -1,5 +1,5 @@
 {
-  "name": "atul-test-github-pages",
+  "name": "atulraj06.github.io",
   "version": "1.0.0",
   "private": true,
   "description": "A small VitePress site used to test GitHub Pages deployment.",
@@ -10,15 +10,15 @@
   },
   "repository": {
     "type": "git",
-    "url": "git+https://github.com/AtulRaj06/atul-test-github-pages.git"
+    "url": "git+https://github.com/AtulRaj06/atulraj06.github.io"
   },
   "author": "",
   "license": "ISC",
   "type": "module",
   "bugs": {
-    "url": "https://github.com/AtulRaj06/atul-test-github-pages/issues"
+    "url": "https://github.com/AtulRaj06/atulraj06.github.io/issues"
   },
-  "homepage": "https://github.com/AtulRaj06/atul-test-github-pages#readme",
+  "homepage": "https://github.com/AtulRaj06/atulraj06.github.io#readme",
   "devDependencies": {
     "vitepress": "^1.6.4"
   }

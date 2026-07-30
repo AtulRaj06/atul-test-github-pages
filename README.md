@@ -1,4 +1,4 @@
-# atul-test-github-pages
+# atulraj06.github.io
 
 A small [VitePress](https://vitepress.dev) site used to test GitHub Pages deployment.
 
@@ -30,4 +30,4 @@ npm run docs:preview   # preview the production build locally
 
 Once deployed, the site will be available at:
 
-`https://atulraj06.github.io/atul-test-github-pages/`
+`https://atulraj06.github.io/`

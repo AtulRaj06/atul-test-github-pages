@@ -12,4 +12,4 @@ VitePress (Vite + Vue 3), Markdown content, and a small amount of custom theme C
 
 ## Structure
 
-Every page lives under [`docs/`](https://github.com/AtulRaj06/atul-test-github-pages/tree/main/docs) as a Markdown file. Navigation and sidebar are configured once in [`docs/.vitepress/config.mts`](https://github.com/AtulRaj06/atul-test-github-pages/blob/main/docs/.vitepress/config.mts) and shared across every page automatically.
+Every page lives under [`docs/`](https://github.com/AtulRaj06/atulraj06.github.io/tree/main/docs) as a Markdown file. Navigation and sidebar are configured once in [`docs/.vitepress/config.mts`](https://github.com/AtulRaj06/atulraj06.github.io/blob/main/docs/.vitepress/config.mts) and shared across every page automatically.
