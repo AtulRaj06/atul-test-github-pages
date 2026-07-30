@@ -4,7 +4,7 @@ A minimal multi-page site built with [VitePress](https://vitepress.dev), used to
 
 ## Purpose
 
-Verify GitHub Pages handles a VitePress build — client-side routing, relative links, and shared assets — correctly.
+Verify GitHub Pages handles a VitePress build — client-side routing, relative links, and shared assets — correctly...
 
 ## Stack
 
