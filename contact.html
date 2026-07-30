@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Contact — Atul Raj</title>
+<link rel="stylesheet" href="assets/style.css">
+</head>
+<body>
+<div class="layout">
+  <aside class="sidebar">
+    <a class="brand" href="index.html">atul-test-pages</a>
+    <nav>
+      <ul>
+        <li><a href="index.html">Home</a></li>
+        <li><a href="about.html">About</a></li>
+        <li><a href="projects.html">Projects</a></li>
+        <li><a href="contact.html" class="active">Contact</a></li>
+      </ul>
+    </nav>
+  </aside>
+  <div class="content">
+    <header class="page-header">
+      <h1>Contact</h1>
+      <p>This form is front-end only — it doesn't send anywhere, just demonstrates client-side handling.</p>
+    </header>
+    <main>
+      <form class="contact-form" id="contact-form">
+        <div>
+          <label for="name">Name</label>
+          <input type="text" id="name" name="name" required>
+        </div>
+        <div>
+          <label for="email">Email</label>
+          <input type="email" id="email" name="email" required>
+        </div>
+        <div>
+          <label for="message">Message</label>
+          <textarea id="message" name="message" rows="5" required></textarea>
+        </div>
+        <button type="submit">Send</button>
+        <div id="form-status"></div>
+      </form>
+    </main>
+    <footer>
+      Built to test GitHub Pages · Last updated <span id="build-date"></span>
+    </footer>
+  </div>
+</div>
+<script src="assets/main.js"></script>
+</body>
+</html>
